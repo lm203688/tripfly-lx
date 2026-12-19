@@ -53,11 +53,11 @@ trip planner, itinerary, travel plan, vacation, packing list, travel budget, sin
 
 | File | Caption |
 |---|---|
-| `screenshots/TripFly_home.png` | Trip header with destination, dates, budget and what is left |
-| `screenshots/TripFly_days.png` | Daily plan: places with addresses, times and costs |
-| `screenshots/TripFly_checklist.png` | Checklist and budget: packing items and per-day totals |
-| `screenshots/TripFly_pro.png` | Pro: one-time unlock of unlimited AI itineraries |
-| `screenshots/TripFly_settings.png` | Settings: bring-your-own-key provider, API key held for the session only |
+| `screenshots/TripFly_1_home.png` | Trip header with destination, dates, budget and what is left |
+| `screenshots/TripFly_2_days.png` | Daily plan: places with addresses, times and costs |
+| `screenshots/TripFly_3_checklist.png` | Checklist and budget: packing items and per-day totals |
+| `screenshots/TripFly_4_pro.png` | Pro: one-time unlock of unlimited AI itineraries |
+| `screenshots/TripFly_5_settings.png` | Settings: bring-your-own-key provider, API key held for the session only |
 
 ## Icons
 
